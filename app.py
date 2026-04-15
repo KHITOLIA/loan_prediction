@@ -1,5 +1,5 @@
 from flask import Flask, render_template, redirect, request
-from src.db import Database
+from db import Database
 import pickle
 
 
